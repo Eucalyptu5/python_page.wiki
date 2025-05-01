@@ -1,1 +1,0 @@
-In the following pages you can find the wiki for the Python basics
