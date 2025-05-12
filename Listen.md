@@ -32,3 +32,16 @@ Damit würde die Konsole das `string` Element Mohrrüben ausgeben, da diese das 
 ACHTUNG: Bei Python fängt man immer bei "0" an zu zählen. 
 
 String-Funktionalitäten (Indexing, Slicing) sind auch auf Listeneinträge anwendbar. 
+
+#Funktionen für Listen
+
+Es gibt in Python verschiedene Funktionen für Listen, um diese zu bearbeiten. 
+
+Zum Beipsiel gibt es die funktion `append`, mit Hilfe welcher man eine Liste erweitern kann. 
+
+Dies macht man, indem man den Listennamen erneut aufschreibt und am Ende mit einem "." ergänzt, dann kann man sich eine Listenfunktion aussuchen. 
+
+```bash
+
+einkaufszettel = ["Banane" , "Wassereis"]
+einkaufszettel.append("Nüsse") 
