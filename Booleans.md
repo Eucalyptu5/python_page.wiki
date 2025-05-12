@@ -69,5 +69,20 @@ else:
 
 ```
 
+Man kann so viele if-Bedingungen vor dem else machen, wie man möchte:
+
+```bash
+
+if streckeinkm < 3:
+      print("Laufe doch zu Fuß!")
+elif streckeinkm == 3:
+      print("Die Stecke ist lang, nimm die Laufschuhe")
+else:
+      print("Nimm das Auto!")
+
+```
+
+
+
 
 
