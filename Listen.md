@@ -19,3 +19,14 @@ Sie werden wie Variablen erstellt:
 Wie im Beispiel **einkaufszettel** oben zu sehen, kann man in einer Liste mehrere Elemente speichern. 
 
 im Beispiel ist nur der Datentyp `string` vorhanden, es könnte aber auch ein `int` oder `float` sein.
+
+Man kann sich mit der Funktion `print` die gesamte Liste in der Konsole ausgeben lassen, oder mit Hilfe des Index eine bestimmte Position der Liste. 
+
+```bash
+
+einkaufszettel = ["Banane" , " Weintrauben" , Mohrrüben"] 
+print(einkaufszettel[2])
+
+```
+Damit würde die Konsole das `string` Element Mohrrüben ausgeben, da diese das dritte Element ist. 
+ACHTUNG: Bei Python fängt man immer bei "0" an zu zählen- 
