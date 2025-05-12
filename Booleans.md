@@ -44,3 +44,28 @@ print(2 == 2)
 
 True
 ```
+
+# if-else-Bedingungen
+
+- logische Prüfung
+
+**if** Prüfung:
+Body = Programm für Prüfung _True_
+
+**elif** weitere Prüfung: 
+Body
+
+**else**
+Body: Programm, wenn alles bisherigen Prüfungen _False_
+
+Bei Python wird bei einer if Bedingung der nach dem Doppelpunkt stehende Code nur ausgeführt, wenn dieser eingerückt ist:
+
+```bash
+
+if streckeInKm < 3:
+> print("lauf doch zu Fuß!")
+
+```
+
+
+
