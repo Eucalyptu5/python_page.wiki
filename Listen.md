@@ -29,4 +29,6 @@ print(einkaufszettel[2])
 
 ```
 Damit würde die Konsole das `string` Element Mohrrüben ausgeben, da diese das dritte Element ist. 
-ACHTUNG: Bei Python fängt man immer bei "0" an zu zählen- 
+ACHTUNG: Bei Python fängt man immer bei "0" an zu zählen. 
+
+String-Funktionalitäten (Indexing, Slicing) sind auch auf Listeneinträge anwendbar. 
