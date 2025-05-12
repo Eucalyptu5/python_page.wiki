@@ -1,4 +1,4 @@
-# Welcome on my Python learning wiki
+# Welcome on my Python learning Wiki
 
 Inhalt: 
 
