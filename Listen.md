@@ -14,4 +14,7 @@ Sie werden wie Variablen erstellt:
 
 leere_liste = []
 
+einkaufszettel = ["Banane" , " Weintrauben" , Mohrrüben"] 
+
 ```
+Wie im Beispiel **einkaufszettel** oben zu sehen, kann man in einer Liste mehrere Elemente speichern. 
