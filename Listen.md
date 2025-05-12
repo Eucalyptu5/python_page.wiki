@@ -13,7 +13,7 @@ Sie werden wie Variablen erstellt:
 
 `leere_liste = [ ]`
 
-`einkaufszettel = ["Banane" , " Weintrauben" , Mohrrüben"] `
+`einkaufszettel = ["Banane" , " Weintrauben" , "Mohrrüben"] `
 
 
 Wie im Beispiel **einkaufszettel** oben zu sehen, kann man in einer Liste mehrere Elemente speichern. 
@@ -24,7 +24,7 @@ Man kann sich mit der Funktion `print` die gesamte Liste in der Konsole ausgeben
 
 ```bash
 
-einkaufszettel = ["Banane" , " Weintrauben" , Mohrrüben"] 
+einkaufszettel = ["Banane" , " Weintrauben" , "Mohrrüben"] 
 print(einkaufszettel[2])
 
 ```
