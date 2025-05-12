@@ -63,7 +63,7 @@ Bei Python wird bei einer if Bedingung der nach dem Doppelpunkt stehende Code nu
 ```bash
 
 if streckeInKm < 3:
-> print("lauf doch zu Fuß!")
+     print("lauf doch zu Fuß!")
 
 ```
 
