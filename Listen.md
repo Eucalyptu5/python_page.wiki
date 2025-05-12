@@ -17,3 +17,5 @@ Sie werden wie Variablen erstellt:
 
 
 Wie im Beispiel **einkaufszettel** oben zu sehen, kann man in einer Liste mehrere Elemente speichern. 
+
+im Beispiel ist nur der Datentyp `string` vorhanden, es könnte aber auch ein `int` oder `float` sein.
