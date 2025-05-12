@@ -7,3 +7,11 @@ Weitere komplexe Datentypen sind zum Beispiel Tupel und Dictionaries.
 **Geordnete & veränderbare** Sammlung von Daten. 
 
 Listen sind veränderbar, das heißt man kann Objekte hinzufügen, entfernen und ändern.
+
+Sie werden wie Variablen erstellt:
+
+´´´bash 
+
+leere_liste = []
+
+```
