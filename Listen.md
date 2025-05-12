@@ -1,7 +1,6 @@
-** Komplexe Datentypen**
+Listen gehören zu den **Komplexe Datentypen**, sie dienen zur Zusammenfassung von Daten verschiedener Datentypen. 
+Weitere komplexe Datentypen sind zum Beispiel Tupel und Dictionaries.
 
-* zur Zusammenfassung von Daten verschiedener Datentypen
-* Listen, Tupel, Dictionaries
 
 **Listen** sind angegeben als `list` in eckigen Klammern **[ ]**.
 **Geordnete & veränderbare** Sammlung von Daten. 
