@@ -1,4 +1,4 @@
-# Blogpost: Variablen in Python 
+# Variablen in Python 
 
 - Variablen sind Platzhalter, dem Werte zugewiesen werden können
 - zur Wiederverwendung an späterer Stelle im Programm
