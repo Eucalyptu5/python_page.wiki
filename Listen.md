@@ -118,6 +118,9 @@ print(einkaufszettel[2][0])
 
 # Ausgabe: Schokolade
 
+# Dabei wird die slice Methode angewendet, wenn man diese mehrfach hintereinander anwendet, wie im zweiten Beispiel, dann wird immer das nächst kleinere Element zerlegt. 
+# Also: Liste -> einzelner String, für mehr Infos schaue unter slice nach. 
+
 ``` 
 
 
