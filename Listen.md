@@ -53,17 +53,24 @@ einkaufszettel.append("Nüsse")
 `f.insert(_;...)`
 Mit dieser Funktion kann man einen Wert an einer bestimmten Stelle in der Liste ergänzen
 
-Beispiel: 
+```bash
+
 `einkaufsliste.insert(0, "Schuhe")`
+
 In diesem Beispiel würden die Schuhe an der ersten Stelle der Liste eingefügt. 
+
+```
 
 `f.remove(...)`
 Mit dieser Funktion kann man einen bestimmten Wert aus der Liste löschen. 
 
-Beispiel: 
+```bash
+
 `einkaufsliste.remove("Nüsse")`
+
 In diesem Beispiel würde man den Wert "Nüsse" aus der Liste löschen
 
+```
 
 `f.pop()` 
 Mit dieser Funktion wird immer das letzte Element aus einer Liste gelöscht
