@@ -55,7 +55,7 @@ Mit dieser Funktion kann man einen Wert an einer bestimmten Stelle in der Liste 
 
 ```bash
 
-`einkaufsliste.insert(0, "Schuhe")`
+einkaufsliste.insert(0, "Schuhe")
 
 In diesem Beispiel würden die Schuhe an der ersten Stelle der Liste eingefügt. 
 
@@ -66,7 +66,7 @@ Mit dieser Funktion kann man einen bestimmten Wert aus der Liste löschen.
 
 ```bash
 
-`einkaufsliste.remove("Nüsse")`
+einkaufsliste.remove("Nüsse")
 
 In diesem Beispiel würde man den Wert "Nüsse" aus der Liste löschen
 
