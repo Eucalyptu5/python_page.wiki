@@ -59,7 +59,7 @@ Weitere Funktionen für Listen sind:
 
 `len(f)` Beispiel: hier wird die Länge der Liste ausgegeben
 
-´´´bash
+```bash
 
 print(len(einkaufszettel))
 
