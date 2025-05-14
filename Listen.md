@@ -111,6 +111,13 @@ print(einkaufszettel[2])
 
 # Ausgabe: [Schokolade, Gummibären]
 
+# Möchte man nur einen Wert der zweiten Liste ausgegeben haben, kann man das wie folgt machen: 
+
+einkaufszettel = ["Banane" , "Möhren" , ["Schokolade", "Gummibären"]]
+print(einkaufszettel[2][0])
+
+# Ausgabe: Schokolade
+
 ``` 
 
 
