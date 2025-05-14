@@ -53,6 +53,18 @@ Weitere Funktionen für Listen sind:
 `f.insert(_;...)`
 `f.remove(...)`
 `f.pop()`
-`del f[_]`
+
+`del f[_]` Löscht den angegebenen Wert aus der Liste
+
+
+`len(f)` Beispiel: hier wird die Länge der Liste ausgegeben
+
+´´´bash
+
+print(len(einkaufszettel))
+
+```
+
+
 
 
