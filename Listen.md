@@ -107,7 +107,7 @@ Wenn in diesem Beispiel der dritte Wert der Liste ausgegeben werden soll, dann w
 einkaufszettel = ["Banane" , "Möhren" , ["Schokolade", "Gummibären"]]
 print(einkaufszettel[2])
 
-# Ausgabe: [Schokolade, Gummitiere]
+# Ausgabe: [Schokolade, Gummibären]
 
 ``` 
 
