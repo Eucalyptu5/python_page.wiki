@@ -1,4 +1,4 @@
-# Blogpost: Booleans in Python
+# Booleans in Python
 
 - Booleans sind Wahrheitswerte, werden oft verwendet, um zu überprüfen, ob eine Bedingung WAHR oder FALSCH ist
 - `True` oder `False`
