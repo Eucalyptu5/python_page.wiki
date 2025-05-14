@@ -37,7 +37,7 @@ String-Funktionalitäten (Indexing, Slicing) sind auch auf Listeneinträge anwen
 
 Es gibt in Python verschiedene Funktionen für Listen, um diese zu bearbeiten. 
 
-Zum Beipsiel gibt es die funktion `append`, mit Hilfe welcher man eine Liste erweitern kann. 
+Zum Beipsiel gibt es die funktion `f.append(...)`, mit Hilfe welcher man eine Liste erweitern kann. 
 
 Dies macht man, indem man den Listennamen erneut aufschreibt und am Ende mit einem "." ergänzt, dann kann man sich eine Listenfunktion aussuchen. 
 
