@@ -45,3 +45,14 @@ Dies macht man, indem man den Listennamen erneut aufschreibt und am Ende mit ein
 
 einkaufszettel = ["Banane" , "Wassereis"]
 einkaufszettel.append("Nüsse") 
+
+```
+
+Weitere Funktionen für Listen sind: 
+
+`f.insert(_;...)`
+`f.remove(...)`
+`f.pop()`
+`del f[_]`
+
+
