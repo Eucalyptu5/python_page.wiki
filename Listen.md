@@ -51,8 +51,23 @@ einkaufszettel.append("Nüsse")
 # Weitere Funktionen für Listen sind: 
 
 `f.insert(_;...)`
+Mit dieser Funktion kann man einen Wert an einer bestimmten Stelle in der Liste ergänzen
+
+Beispiel: 
+`einkaufsliste.insert(0, "Schuhe")`
+In diesem Beispiel würden die Schuhe an der ersten Stelle der Liste eingefügt. 
+
 `f.remove(...)`
-`f.pop()`
+Mit dieser Funktion kann man einen bestimmten Wert aus der Liste löschen. 
+
+Beispiel: 
+`einkaufsliste.remove("Nüsse")`
+In diesem Beispiel würde man den Wert "Nüsse" aus der Liste löschen
+
+
+`f.pop()` 
+Mit dieser Funktion wird immer das letzte Element aus einer Liste gelöscht
+
 
 `del f[_]` Löscht den angegebenen Wert aus der Liste
 
