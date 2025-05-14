@@ -95,5 +95,23 @@ Gibt das kleinste Element einer Liste aus
 Gibt das größte Element einer Liste aus
 
 
+# Verschachtelte Listen
+
+Listen sind verschachtelbar, `liste1[..., ..., liste2[..., ...]]`
+
+In diesem Fall zählt die Liste2 als ein Element in Liste1. 
+Wenn in diesem Beispiel der dritte Wert der Liste ausgegeben werden soll, dann würde das wie folgt aussehen. 
+
+```bash
+
+einkaufszettel = ["Banane" , "Möhren" , ["Schokolade", "Gummibären"]]
+print(einkaufszettel[2])
+
+# Ausgabe: [Schokolade, Gummitiere]
+
+``` 
+
+
+
 
 
