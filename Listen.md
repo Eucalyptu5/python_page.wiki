@@ -33,7 +33,7 @@ ACHTUNG: Bei Python fängt man immer bei "0" an zu zählen.
 
 String-Funktionalitäten (Indexing, Slicing) sind auch auf Listeneinträge anwendbar. 
 
-#Funktionen für Listen
+# Funktionen für Listen
 
 Es gibt in Python verschiedene Funktionen für Listen, um diese zu bearbeiten. 
 
@@ -57,14 +57,12 @@ Beispiel:
 `einkaufsliste.insert(0, "Schuhe")`
 In diesem Beispiel würden die Schuhe an der ersten Stelle der Liste eingefügt. 
 
-
 `f.remove(...)`
 Mit dieser Funktion kann man einen bestimmten Wert aus der Liste löschen. 
 
 Beispiel: 
 `einkaufsliste.remove("Nüsse")`
 In diesem Beispiel würde man den Wert "Nüsse" aus der Liste löschen
-
 
 
 `f.pop()` 
