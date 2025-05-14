@@ -1,3 +1,5 @@
+# Allgemein 
+
 Listen gehören zu den **Komplexe Datentypen**, sie dienen zur Zusammenfassung von Daten verschiedener Datentypen. 
 
 Weitere komplexe Datentypen sind zum Beispiel Tupel und Dictionaries.
