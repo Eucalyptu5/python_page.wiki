@@ -57,12 +57,14 @@ Beispiel:
 `einkaufsliste.insert(0, "Schuhe")`
 In diesem Beispiel würden die Schuhe an der ersten Stelle der Liste eingefügt. 
 
+
 `f.remove(...)`
 Mit dieser Funktion kann man einen bestimmten Wert aus der Liste löschen. 
 
 Beispiel: 
 `einkaufsliste.remove("Nüsse")`
 In diesem Beispiel würde man den Wert "Nüsse" aus der Liste löschen
+
 
 
 `f.pop()` 
