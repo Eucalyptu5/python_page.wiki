@@ -57,7 +57,7 @@ Weitere Funktionen für Listen sind:
 `del f[_]` Löscht den angegebenen Wert aus der Liste
 
 
-`len(f)` Beispiel: hier wird die Länge der Liste ausgegeben
+`len(f)` Beispiel: hier wird die Länge der Liste ausgegeben, um zum Beispiel herausfinden zu können, wie viele Kunden man schon in einer Liste hat
 
 ```bash
 
