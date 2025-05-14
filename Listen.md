@@ -48,7 +48,7 @@ einkaufszettel.append("Nüsse")
 
 ```
 
-Weitere Funktionen für Listen sind: 
+# Weitere Funktionen für Listen sind: 
 
 `f.insert(_;...)`
 `f.remove(...)`
@@ -64,6 +64,13 @@ Weitere Funktionen für Listen sind:
 print(len(einkaufszettel))
 
 ```
+
+`min(f)` 
+Gibt das kleinste Element einer Liste aus
+
+
+`max(f)`
+Gibt das größte Element einer Liste aus
 
 
 
