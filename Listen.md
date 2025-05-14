@@ -48,7 +48,7 @@ einkaufszettel.append("Nüsse")
 
 ```
 
-# Weitere Funktionen für Listen sind: 
+# Weitere Funktionen für Listen sind 
 
 `f.insert(_;...)`
 Mit dieser Funktion kann man einen Wert an einer bestimmten Stelle in der Liste ergänzen
